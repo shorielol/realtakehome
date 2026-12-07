@@ -1,6 +1,6 @@
 /**
- * Every statutory number the engine uses, with the page it came from.
- * All sources were read on 7 December 2026. The methodology drawer renders from this file.
+ * Every statutory number the engine uses, with the document it came from.
+ * Checked on 7 and 8 December 2026. The methodology drawer renders from this file.
  */
 
 export interface Bracket {
@@ -10,7 +10,7 @@ export interface Bracket {
 }
 
 export const INDIA = {
-  source: 'https://www.incometaxindia.gov.in/w/section-202-78',
+  source: 'https://www.indiabudget.gov.in/doc/memo.pdf',
   newRegime: {
     standardDeduction: 75_000,
     brackets: [
@@ -137,7 +137,7 @@ export const UNITED_KINGDOM = {
 export const SINGAPORE = {
   source:
     'https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates',
-  cpfSource: 'https://www.cpf.gov.sg/service/article/what-is-the-ordinary-wage-ow-ceiling',
+  cpfSource: 'https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay',
   earnedIncomeRelief: 1_000,
   brackets: [
     { upTo: 20_000, rate: 0 },
@@ -162,6 +162,7 @@ export const SINGAPORE = {
 export const UNITED_STATES = {
   source:
     'https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill',
+  payrollSource: 'https://www.irs.gov/taxtopics/tc751',
   federal: {
     standardDeduction: 16_100,
     brackets: [

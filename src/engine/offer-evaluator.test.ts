@@ -89,6 +89,13 @@ describe('buildVerdict', () => {
   test('says so when no offer covers its costs', () => {
     expect(verdictFor([createOffer('mumbai', 600_000), createOffer('london', 26_000)]).headline).toMatch(/covers its living costs/)
   })
+  test('housing alone decides the cash winner in every preset, as the readme says', () => {
+    for (const { offers } of PRESETS) {
+      const shared = offers.map((offer) => ({ ...offer, expenses: createOffer(offer.city, 0, 'shared').expenses }))
+      expect(verdictFor([...offers]).winners.cash).toBe(0)
+      expect(verdictFor(shared).winners.cash).toBe(1)
+    }
+  })
   test('every preset yields finite numbers and a verdict', () => {
     for (const preset of PRESETS) {
       const results = evaluateOffers(preset.offers, settings)

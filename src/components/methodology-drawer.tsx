@@ -40,7 +40,7 @@ const Formula = ({ children }: { children: ReactNode }) => (
 
 function IndiaSection() {
   return (
-    <Section title="India, FY 2026-27" sources={[{ label: 'Income Tax Department', href: INDIA.source }]}>
+    <Section title="India, FY 2026-27" sources={[{ label: 'Budget 2026 memorandum', href: INDIA.source }]}>
       <p>
         The new regime takes off a {formatMoney(INDIA.newRegime.standardDeduction, 'INR')} standard deduction, then applies the slabs. If
         taxable income is {formatMoney(INDIA.newRegime.rebateIncomeLimit, 'INR')} or less, the rebate clears the bill, so a salary of
@@ -134,7 +134,8 @@ function UnitedStatesSection() {
     <Section
       title="United States, 2026"
       sources={[
-        { label: 'IRS', href: UNITED_STATES.source },
+        { label: 'IRS brackets', href: UNITED_STATES.source },
+        { label: 'IRS payroll tax', href: UNITED_STATES.payrollSource },
         { label: 'New York IT-2105-I', href: newYork.source },
         { label: 'California FTB', href: california.source },
       ]}
@@ -261,7 +262,7 @@ export function MethodologyDrawer({ isOpen, onClose }: MethodologyDrawerProps) {
         </div>
         <p className="text-sm leading-relaxed text-zinc-300">
           Every tax here is worked out slab by slab from the tables below, which are the same tables the calculator reads. They were checked
-          against the official pages on 7 December 2026. This is a planning tool for employees with ordinary salaries, and it is not tax advice.
+          in December 2026 against the documents linked under each country. This is a planning tool for employees with ordinary salaries, and it is not tax advice.
         </p>
         <ComparisonSection />
         <IndiaSection />
