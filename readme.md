@@ -10,7 +10,7 @@ You enter two or three offers. Each one becomes a payslip: gross pay, every tax 
 
 ## What it found
 
-I expected the offer abroad to win every time. With the starting numbers it depends on one thing, which is whether you rent your own flat in the centre or share.
+The bigger salary does not settle it. With the starting numbers, all four built-in comparisons turn on whether you rent your own flat in the centre or share one.
 
 | Offer A | Offer B | Own flat, more cash left each month | Shared flat, more cash left each month |
 |---|---|---|---|
@@ -19,9 +19,9 @@ I expected the offer abroad to win every time. With the starting numbers it depe
 | Delhi NCR, ₹22 lakh | London, £55,000 | Delhi NCR by ₹86,640 | London by ₹39,837 |
 | Bengaluru, ₹28 lakh | Singapore, S$84,000 | Bengaluru by ₹49,799 | Singapore by ₹88,783 |
 
-The city costs behind this table are my estimates, so check them against a real listing before you lean on it.
+The city costs behind this table are estimates, so check them against a real listing before you lean on it.
 
-The Dutch 30% ruling was the other surprise. It can't push your taxable pay below €48,013, so at €58,000 it shelters 17.2% of your salary. You need about €68,590 to get the full 30%, and the rate falls to 27% in 2027.
+The Dutch 30% ruling is worth less than its name at this level. It can't push your taxable pay below €48,013, so at €58,000 it shelters 17.2% of your salary. You need about €68,590 to get the full 30%, and the rate falls to 27% in 2027.
 
 ## Run it
 
@@ -52,7 +52,7 @@ The "Tax & PPP methodology" button in the app lists every bracket, formula and s
 
 - City costs are rounded estimates for one adult. Every one has a slider.
 - Exchange rates are fixed at the European Central Bank's 7 December 2026 rates.
-- The 2027 salary floors for the Dutch ruling are my estimate, because the indexed amounts weren't out yet.
+- The 2027 salary floors for the Dutch ruling are an estimate, because the indexed amounts weren't out yet.
 - Savings earn the same return in every country, and tax on investment gains is left out.
 - Employer pensions, health plans, student loans, spouses and children are left out too.
 
