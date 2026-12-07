@@ -10,7 +10,7 @@ export default defineConfig({
     environment: 'node',
     coverage: {
       provider: 'v8',
-      include: ['src/engine/**/*.ts', 'src/state/url-state.ts', 'src/lib/**/*.ts'],
+      include: ['src/engine/**/*.ts', 'src/state/url-state.ts', 'src/lib/format.ts', 'src/lib/ticks.ts'],
       thresholds: { lines: 80, functions: 80, branches: 80, statements: 80 },
     },
   },

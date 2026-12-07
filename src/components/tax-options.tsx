@@ -89,7 +89,7 @@ export function TaxOptions(props: TaxOptionsProps) {
     case 'netherlands':
       return <NetherlandsOptions {...props} />
     case 'united-kingdom':
-      return <p className="text-[13px] text-zinc-500">Income tax and National Insurance for England, Wales and Northern Ireland.</p>
+      return <p className="text-[13px] text-faint">Income tax and National Insurance for England, Wales and Northern Ireland.</p>
     case 'singapore':
       return (
         <SegmentedControl

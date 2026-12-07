@@ -16,7 +16,7 @@ export function Toggle({ label, hint, isOn, onChange }: ToggleProps) {
     >
       <span className="text-[13px] text-soft">
         {label}
-        {hint ? <span className="block text-xs text-zinc-500">{hint}</span> : null}
+        {hint ? <span className="block text-xs text-faint">{hint}</span> : null}
       </span>
       <span className={`relative h-[18px] w-8 shrink-0 rounded-full transition-colors ${isOn ? 'bg-ink' : 'bg-zinc-700'}`}>
         <span

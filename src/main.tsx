@@ -1,6 +1,6 @@
-import '@fontsource-variable/red-hat-display/index.css'
-import '@fontsource-variable/red-hat-mono/index.css'
-import '@fontsource-variable/red-hat-text/index.css'
+// Both families draw the rupee sign, which many fonts leave to a mismatched fallback.
+import '@fontsource-variable/reddit-mono/index.css'
+import '@fontsource-variable/schibsted-grotesk/index.css'
 import './index.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

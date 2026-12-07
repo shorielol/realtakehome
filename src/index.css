@@ -1,15 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Red Hat Display Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Red Hat Text Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Red Hat Mono Variable", ui-monospace, monospace;
+  --font-display: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Reddit Mono Variable", ui-monospace, monospace;
   --color-surface: #09090b;
   --color-raised: #121215;
   --color-field: #1a1a1e;
   --color-line: #27272a;
   --color-ink: #fafafa;
   --color-soft: #a1a1aa;
+  --color-faint: #8b8b94;
   --color-gain: #10b981;
   --color-gain-ink: #34d399;
   --color-loss: #ef4444;
